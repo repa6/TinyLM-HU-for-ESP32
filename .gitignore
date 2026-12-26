@@ -2,6 +2,8 @@
 __pycache__/
 .pytest_cache/
 kimenet/
+# az esp32 csomag ide is kiírja a lefordított programot
+firmware/*/build/
 elozo/
 # saját hálózati beállítás, soha ne kerüljön ki
 firmware/morzsa/helyi.h

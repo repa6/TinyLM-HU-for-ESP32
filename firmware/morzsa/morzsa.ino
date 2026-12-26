@@ -1,12 +1,12 @@
-// Morzsa: magyar nyelvi modell ESP8266-on, az otthoni Wi-Fi-n.
+// Morzsa: magyar nyelvi modell ESP32-n, az otthoni Wi-Fi-n.
 // A TinyLM for ESP8266 (Copyright 2026 Sri Hariharan U, Apache-2.0) módosított változata:
-// ékezetes kimenet, 5 betűs szótövek, otthoni Wi-Fi, új webes felület.
+// ékezetes kimenet, 5 betűs szótövek, otthoni Wi-Fi, új webes felület, ESP32.
 #include <Arduino.h>
-#include <ESP8266WiFi.h>
+#include <WiFi.h>
 #include <math.h>
 #include <string.h>
 #include "weights.h"
-constexpr int MAX_INPUT = 240, MAX_REPLY = 160, STEM = 5, MAX_WORDS = 61;
+constexpr int MAX_QUESTION = 240, MAX_REPLY = 160, STEM = 5, MAX_WORDS = 61;
 static_assert(HIDDEN % 4 == 0 && EMBED % 4 == 0 && WORD_DIM % 4 == 0, "4-gyel osztható méret kell");
 float state[HIDDEN], inputGates[3 * HIDDEN], recurrentGates[3 * HIDDEN], pooled[WORD_DIM], wordAttention[MAX_WORDS];
 int16_t hq[HIDDEN], eq[EMBED], pooledQ[WORD_DIM];
@@ -136,8 +136,13 @@ bool verify() {
 
 void setup() {
   Serial.begin(115200); delay(300);
-  Serial.printf("\n[MORZSA szotar=%d mhz=%u szabad=%u]\n", WORD_COUNT, ESP.getCpuFreqMHz(), ESP.getFreeHeap());
+  Serial.printf("\n[MORZSA szotar=%d mhz=%u szabad=%u]\n", WORD_COUNT, (unsigned)ESP.getCpuFreqMHz(), (unsigned)ESP.getFreeHeap());
+  uint32_t started = millis();
   ready = verify();
+  Serial.printf("[ONELLENORZES %s ms=%u]\n", ready ? "JO" : "HIBAS", (unsigned)(millis() - started));
   startNetwork();
+#ifdef MORZSA_FRISSITES
+  if (ready) frissitesRendben();
+#endif
 }
 void loop() { networkLoop(); delay(1); }

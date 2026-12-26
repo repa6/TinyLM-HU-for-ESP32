@@ -1,8 +1,8 @@
-# TinyLM-HU for ESP8266: Morzsa
+# TinyLM-HU for ESP32: Morzsa
 
-Magyarul válaszoló, parányi nyelvi modell, amely **teljes egészében egy ESP8266 chipen fut**. Nincs felhő, nincs API-kulcs. A panel felcsatlakozik az otthoni Wi-Fi-re, és böngészőből lehet vele beszélgetni.
+Magyarul válaszoló, parányi nyelvi modell, amely **teljes egészében egy ESP32 chipen fut**. Nincs felhő, nincs API-kulcs. A panel felcsatlakozik az otthoni Wi-Fi-re, és böngészőből lehet vele beszélgetni.
 
-*A tiny Hungarian neural language model running entirely on an ESP8266, served as a chat page on your home Wi-Fi. Based on [TinyLM for ESP8266](https://github.com/srihariharanu/TinyLM-for-ESP8266) by Sri Hariharan U. Documentation is in Hungarian.*
+*A tiny Hungarian neural language model running entirely on an ESP32, served as a chat page on your home Wi-Fi. Based on [TinyLM for ESP8266](https://github.com/srihariharanu/TinyLM-for-ESP8266) by Sri Hariharan U. Documentation is in Hungarian.*
 
 ![Beszélgetés Morzsával](kepek/morzsa-beszelgetes-v0.2.0.png)
 
@@ -16,46 +16,48 @@ Magyarul válaszoló, parányi nyelvi modell, amely **teljes egészében egy ESP
 | Próbakérdések, amelyek nem szerepeltek a tanításban | 99/106 jó (93%) |
 | Független vizsga, csak az új szóösszetételek | 236/297 jó (79%), a v0.1.0 modellje 168/297 (57%) |
 | Ugyanez egyszerű szóstatisztikával, neuronháló nélkül | 88%, illetve 71% |
-| Egy válasz ideje a hálózaton át | 3,1-4,7 másodperc |
-| Szabad memória működés közben | 41 KB (fix IP-címmel) |
+| A lefordított program | 1,27 MB, benne a modellel |
+| Egy válasz ideje | az eredeti ESP8266-on 3,1-4,7 másodperc, ESP32-n még nincs mérve |
 | Tanítás Google Colabon, T4-es videokártyán | 104 másodperc |
 
 ## Mire ne számíts
 
 - **Nem gondolkodik és nem tud számolni.** Felismeri a témát, és betűnként előállítja a hozzá tanult választ.
 - Az ismeretlen kérdésre többnyire azt feleli, hogy nem tudja, de egy-egy ismerős szó félreviszi. A „hány lába van 4 kecskének?” kérdésre a chip lábairól beszél.
+- Magáról még azt mondja, hogy ESP8266-on fut: ez a betanított válaszaiban van, csak új tanítással változik.
 - Előzményekre nem emlékszik, minden kérdés új beszélgetés.
 - A tanítóanyagot és a próbakérdéseket is AI (Claude Code) írta, ezért a mért pontosság valószínűleg jobb annál, amit élő beszélgetésben tapasztalsz. A 106 próbakérdés szerzője a tananyagot is ismerte, a független vizsgáé nem: ez magyarázza a két szám közti különbséget.
 
 ## Kipróbálás
 
-Kell hozzá egy ESP8266 legalább 1 MB, a megadott beállítással 4 MB flash memóriával, az [arduino-cli](https://arduino.github.io/arduino-cli/) és az `esp8266:esp8266` 3.0.2 csomag. A betanított modell a repóban van (`firmware/morzsa/weights.h`), tanítani nem kell.
+Kell hozzá egy ESP32 legalább 4 MB flash memóriával, az [arduino-cli](https://arduino.github.io/arduino-cli/) és az `esp32:esp32` 3.3.9 csomag. A betanított modell a repóban van (`firmware/morzsa/weights.h`), tanítani nem kell.
 
 ```bash
+arduino-cli core install esp32:esp32@3.3.9 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
 bash fordit.sh
-esptool.py --port /dev/ttyUSB0 erase_flash
-esptool.py --port /dev/ttyUSB0 write_flash 0x0 kimenet/firmware/morzsa.ino.bin
+esptool --port /dev/ttyUSB0 erase-flash
+esptool --port /dev/ttyUSB0 write-flash 0x0 kimenet/firmware/morzsa.ino.merged.bin
 ```
 
-A törlés a panel eredeti programját is eltünteti. Ha meg akarod tartani, előbb mentsd le (`esptool.py read_flash 0 0x400000 mentes.bin`), és **a mentést ne oszd meg**: benne lehet a Wi-Fi-jelszavad.
+A `morzsa.ino.merged.bin` a teljes 4 MB-os flash képe, ezért a 0x0 címre kell írni. A törlés a panel eredeti programját és a mentett Wi-Fi-adatokat is eltünteti. Ha meg akarod tartani, előbb mentsd le (`esptool read-flash 0 0x400000 mentes.bin`), és **a mentést ne oszd meg**: benne lehet a Wi-Fi-jelszavad.
+
+Ha a feltöltés nem indul el, tartsd nyomva a panel BOOT gombját, amíg az esptool csatlakozik. Más panelhez az `FQBN` változóval adhatsz meg másik beállítást, például ESP32-S3-hoz: `FQBN=esp32:esp32:esp32s3:PartitionScheme=huge_app bash fordit.sh`.
 
 ### Első indítás
 
-1. Csatlakozz a `Morzsa-beallitas` Wi-Fi-hez, jelszó: `morzsa8266`.
-2. Nyisd meg a http://192.168.4.1/ oldalt, és add meg az otthoni, jelszóval védett, 2,4 GHz-es Wi-Fi adatait. Ezeket csak a panel tárolja.
+1. Csatlakozz a `Morzsa-beallitas` Wi-Fi-hez, jelszó: `morzsa-esp32`.
+2. Nyisd meg a http://192.168.4.1/ oldalt, és add meg az otthoni, jelszóval védett, 2,4 GHz-es Wi-Fi adatait. Ezeket csak a panel tárolja (az NVS nevű területen).
 3. Lépj vissza az otthoni Wi-Fi-re, és nyisd meg a http://morzsa.local/ címet. Ha a telefonod ezt nem ismeri, a panel IP-címét a routered listájában `morzsa` néven keresd.
 
 Fix IP-címhez másold a `firmware/morzsa/helyi.pelda.h` fájlt `helyi.h` néven, és írd át.
 
-> **Kipróbálva:** AI-Thinker Black Board T5 (ESP-13), fix IP-címmel, a v0.2.0 modelljével. A routertől kapott cím és a `morzsa.local` név lefordul, de valódi panelen még nem próbáltuk.
+> **Mennyire kipróbált:** az ESP32-es program lefordul, és az Espressif emulátorában (QEMU) mind az 550 próba- és vizsgakérdésre betűre ugyanazt válaszolja, mint az eredeti számolás. Az emulátorban nincs Wi-Fi, ezért a hálózati részt valódi ESP32-n még ki kell próbálni.
 
 A felületen nincs jelszó, a hálózatodon bárki kérdezhet. Az internet felé ne nyisd meg.
 
-### AI-Thinker Black Board T5
+### LED
 
-- **Feltöltéshez:** a `GPIO_0` sorra jumper, a `WIFI_TX` és a `WIFI_RX` sorról a jumperek le. A 3,3 V-os soros átalakító földje a `WIFI_GND`, a TX lába a `WIFI_RX`, az RX lába a `WIFI_TX` sorra megy. Utána ki-be kapcsolás.
-- **Működéshez:** a `GPIO_0` üres, a `WIFI_TX` és a `WIFI_RX` soron jumper.
-- Válasz közben a panel három LED-je körbefut. Ezt a panel STC15 vezérlőchipje kapcsolja soros parancsokra. Más panelen ezek a parancsok csak a soros kimeneten jelennek meg.
+Válasz közben villog a panel LED-je. Alapból a GPIO 2 lábat használja, ez a legtöbb ESP32 DevKit panelen jó. Másik lábhoz írd át a `MORZSA_LED` értékét a `helyi.h` fájlban, a `-1` kikapcsolja.
 
 ## Saját témák tanítása
 
@@ -90,4 +92,4 @@ Felület programoknak: `POST /api/kerdez` (`kerdes` mező), `GET /api/valasz?id=
 
 ## Licenc
 
-Apache License 2.0, lásd `LICENSE` és `NOTICE`. A lefordított program az ESP8266 Arduino csomagot és az Espressif SDK-t is tartalmazza, ezekre a saját licencük érvényes. Ezért a repóban csak forráskód van, lefordított program nincs.
+Apache License 2.0, lásd `LICENSE` és `NOTICE`. A lefordított program az ESP32 Arduino csomagot és az ESP-IDF-et is tartalmazza, ezekre a saját licencük érvényes. Ezért a repóban csak forráskód van, lefordított program nincs.
