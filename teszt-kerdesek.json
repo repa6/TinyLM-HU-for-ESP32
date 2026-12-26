@@ -1,0 +1,532 @@
+[
+ {
+  "prompt": "szép jó reggelt",
+  "expected_hint": "miről beszélgessünk",
+  "topic": "koszones"
+ },
+ {
+  "prompt": "hali morzsa",
+  "expected_hint": "miről beszélgessünk",
+  "topic": "koszones"
+ },
+ {
+  "prompt": "na mizu veled",
+  "expected_hint": "minden áramköröm",
+  "topic": "hogy_vagy"
+ },
+ {
+  "prompt": "hogy vagy mostanában",
+  "expected_hint": "minden áramköröm",
+  "topic": "hogy_vagy"
+ },
+ {
+  "prompt": "elárulod a neved",
+  "expected_hint": "apró nyelvi modell egy",
+  "topic": "nev"
+ },
+ {
+  "prompt": "kihez van szerencsém, ki vagy",
+  "expected_hint": "apró nyelvi modell egy",
+  "topic": "nev"
+ },
+ {
+  "prompt": "mi mindenre vagy képes",
+  "expected_hint": "rövid válaszokat",
+  "topic": "mit_tudsz"
+ },
+ {
+  "prompt": "miről kérdezhetek tőled",
+  "expected_hint": "rövid válaszokat",
+  "topic": "mit_tudsz"
+ },
+ {
+  "prompt": "milyen eszközön futsz",
+  "expected_hint": "fekete panelen",
+  "topic": "hol_futsz"
+ },
+ {
+  "prompt": "hol laksz te",
+  "expected_hint": "fekete panelen",
+  "topic": "hol_futsz"
+ },
+ {
+  "prompt": "működsz internet nélkül",
+  "expected_hint": "nem kell hozzám internet",
+  "topic": "internet"
+ },
+ {
+  "prompt": "tudsz keresni az interneten",
+  "expected_hint": "nem kell hozzám internet",
+  "topic": "internet"
+ },
+ {
+  "prompt": "miből tanítottak be",
+  "expected_hint": "nagyobb számítógépen",
+  "topic": "tanulas"
+ },
+ {
+  "prompt": "tanulsz most is",
+  "expected_hint": "nagyobb számítógépen",
+  "topic": "tanulas"
+ },
+ {
+  "prompt": "mekkora modell vagy",
+  "expected_hint": "kétszázezer",
+  "topic": "meret"
+ },
+ {
+  "prompt": "hány paraméterből állsz",
+  "expected_hint": "kétszázezer",
+  "topic": "meret"
+ },
+ {
+  "prompt": "megjegyezted, amit az előbb mondtam",
+  "expected_hint": "tiszta lappal",
+  "topic": "emlekezet"
+ },
+ {
+  "prompt": "emlékszel még",
+  "expected_hint": "tiszta lappal",
+  "topic": "emlekezet"
+ },
+ {
+  "prompt": "szoktál érezni valamit",
+  "expected_hint": "nincsenek érzéseim",
+  "topic": "erzesek"
+ },
+ {
+  "prompt": "félsz a sötétben",
+  "expected_hint": "nincsenek érzéseim",
+  "topic": "erzesek"
+ },
+ {
+  "prompt": "te most ember vagy vagy gép",
+  "expected_hint": "nem vagyok ember",
+  "topic": "ember_e"
+ },
+ {
+  "prompt": "robot vagy, ugye",
+  "expected_hint": "nem vagyok ember",
+  "topic": "ember_e"
+ },
+ {
+  "prompt": "mennyire vagy megbízható",
+  "expected_hint": "gyakran tévedek",
+  "topic": "tevedes"
+ },
+ {
+  "prompt": "szerintem tévedsz",
+  "expected_hint": "gyakran tévedek",
+  "topic": "tevedes"
+ },
+ {
+  "prompt": "köszi morzsa",
+  "expected_hint": "szívesen",
+  "topic": "koszonom"
+ },
+ {
+  "prompt": "nagyon szépen köszönöm",
+  "expected_hint": "szívesen",
+  "topic": "koszonom"
+ },
+ {
+  "prompt": "na most már mennem kell",
+  "expected_hint": "viszlát",
+  "topic": "elkoszones"
+ },
+ {
+  "prompt": "akkor viszlát",
+  "expected_hint": "viszlát",
+  "topic": "elkoszones"
+ },
+ {
+  "prompt": "jó éjt morzsa",
+  "expected_hint": "jó éjszakát",
+  "topic": "jo_ejt"
+ },
+ {
+  "prompt": "most már megyek aludni",
+  "expected_hint": "jó éjszakát",
+  "topic": "jo_ejt"
+ },
+ {
+  "prompt": "milyen időjárás lesz",
+  "expected_hint": "nem látok ki az ablakon",
+  "topic": "idojaras"
+ },
+ {
+  "prompt": "vigyek esernyőt",
+  "expected_hint": "nem látok ki az ablakon",
+  "topic": "idojaras"
+ },
+ {
+  "prompt": "mondd meg, hány óra van",
+  "expected_hint": "nincs órám",
+  "topic": "pontos_ido"
+ },
+ {
+  "prompt": "milyen nap lesz holnap",
+  "expected_hint": "nincs órám",
+  "topic": "pontos_ido"
+ },
+ {
+  "prompt": "tudsz valami jó viccet",
+  "expected_hint": "miért fázott",
+  "topic": "vicc"
+ },
+ {
+  "prompt": "szeretnék egy viccet hallani",
+  "expected_hint": "miért fázott",
+  "topic": "vicc"
+ },
+ {
+  "prompt": "mondanál nekem egy mesét",
+  "expected_hint": "volt egyszer",
+  "topic": "mese"
+ },
+ {
+  "prompt": "szeretnék egy rövid történetet",
+  "expected_hint": "volt egyszer",
+  "topic": "mese"
+ },
+ {
+  "prompt": "hű, te tényleg ügyes vagy",
+  "expected_hint": "kedves tőled",
+  "topic": "dicseret"
+ },
+ {
+  "prompt": "nagyon cuki vagy morzsa",
+  "expected_hint": "kedves tőled",
+  "topic": "dicseret"
+ },
+ {
+  "prompt": "jaj de buta vagy",
+  "expected_hint": "igyekszem",
+  "topic": "sertes"
+ },
+ {
+  "prompt": "ez egy béna válasz volt",
+  "expected_hint": "igyekszem",
+  "topic": "sertes"
+ },
+ {
+  "prompt": "nagyon unatkozom",
+  "expected_hint": "bütykölj valamit",
+  "topic": "unatkozom"
+ },
+ {
+  "prompt": "adj valami ötletet délutánra",
+  "expected_hint": "bütykölj valamit",
+  "topic": "unatkozom"
+ },
+ {
+  "prompt": "ma nagyon elfáradtam",
+  "expected_hint": "pihenj egy kicsit",
+  "topic": "faradt"
+ },
+ {
+  "prompt": "olyan álmos vagyok",
+  "expected_hint": "pihenj egy kicsit",
+  "topic": "faradt"
+ },
+ {
+  "prompt": "ma szomorú a kedvem",
+  "expected_hint": "beszélj valakivel",
+  "topic": "szomoru"
+ },
+ {
+  "prompt": "nagyon magányos vagyok",
+  "expected_hint": "beszélj valakivel",
+  "topic": "szomoru"
+ },
+ {
+  "prompt": "ma nagyon jó kedvem van",
+  "expected_hint": "ennek örülök",
+  "topic": "boldog"
+ },
+ {
+  "prompt": "köszönöm, jól vagyok",
+  "expected_hint": "ennek örülök",
+  "topic": "boldog"
+ },
+ {
+  "prompt": "melyik szín a kedvenced",
+  "expected_hint": "zöldet",
+  "topic": "kedvenc_szin"
+ },
+ {
+  "prompt": "milyen szín tetszik neked",
+  "expected_hint": "zöldet",
+  "topic": "kedvenc_szin"
+ },
+ {
+  "prompt": "mi a kedvenc kajád, mit eszel",
+  "expected_hint": "áramot fogyasztok",
+  "topic": "kedvenc_etel"
+ },
+ {
+  "prompt": "mit ebédeltél, éhes vagy",
+  "expected_hint": "áramot fogyasztok",
+  "topic": "kedvenc_etel"
+ },
+ {
+  "prompt": "van valami titkod",
+  "expected_hint": "következő betűt",
+  "topic": "titok"
+ },
+ {
+  "prompt": "elmondod, hogyan működsz",
+  "expected_hint": "következő betűt",
+  "topic": "titok"
+ },
+ {
+  "prompt": "elárulod, hány éves vagy",
+  "expected_hint": "2015 körüli",
+  "topic": "kor"
+ },
+ {
+  "prompt": "mikor készítettek",
+  "expected_hint": "2015 körüli",
+  "topic": "kor"
+ },
+ {
+  "prompt": "ki a brazil elnök",
+  "expected_hint": "ezt nem tudom",
+  "topic": "nem_tudom"
+ },
+ {
+  "prompt": "mennyi hétszer hét",
+  "expected_hint": "ezt nem tudom",
+  "topic": "nem_tudom"
+ },
+ {
+  "prompt": "hogyan kell pörköltet főzni",
+  "expected_hint": "ezt nem tudom",
+  "topic": "nem_tudom"
+ },
+ {
+  "prompt": "mi spanyolország fővárosa",
+  "expected_hint": "ezt nem tudom",
+  "topic": "nem_tudom"
+ },
+ {
+  "prompt": "ki volt széchenyi istván",
+  "expected_hint": "ezt nem tudom",
+  "topic": "nem_tudom"
+ },
+ {
+  "prompt": "mennyibe kerül egy telefon",
+  "expected_hint": "ezt nem tudom",
+  "topic": "nem_tudom"
+ },
+ {
+  "prompt": "fordítsd le németre",
+  "expected_hint": "ezt nem tudom",
+  "topic": "nem_tudom"
+ },
+ {
+  "prompt": "melyik a legjobb könyv",
+  "expected_hint": "ezt nem tudom",
+  "topic": "nem_tudom"
+ },
+ {
+  "prompt": "milyen chip az esp8266",
+  "expected_hint": "olcsó, apró chip",
+  "topic": "esp8266"
+ },
+ {
+  "prompt": "mit irányít egy mikrovezérlő",
+  "expected_hint": "parányi számítógép",
+  "topic": "mikrovezerlo"
+ },
+ {
+  "prompt": "mit tárol a ram",
+  "expected_hint": "munkamemóriája",
+  "topic": "ram"
+ },
+ {
+  "prompt": "mit őriz meg a flash",
+  "expected_hint": "áram nélkül is megőrzi",
+  "topic": "flash"
+ },
+ {
+  "prompt": "hogyan köt össze eszközöket a wifi",
+  "expected_hint": "rádióhullámokkal",
+  "topic": "wifi"
+ },
+ {
+  "prompt": "mitől világít egy led",
+  "expected_hint": "apró fényforrás",
+  "topic": "led"
+ },
+ {
+  "prompt": "hogyan tudok villogtatni egy ledet",
+  "expected_hint": "felváltva",
+  "topic": "led_villogtatas"
+ },
+ {
+  "prompt": "mit kapcsol egy relé",
+  "expected_hint": "működtetett kapcsoló",
+  "topic": "rele"
+ },
+ {
+  "prompt": "minek a ledhez ellenállás",
+  "expected_hint": "korlátozza az áramot",
+  "topic": "ellenallas"
+ },
+ {
+  "prompt": "hogyan mérjük a feszültséget",
+  "expected_hint": "voltban",
+  "topic": "feszultseg"
+ },
+ {
+  "prompt": "miben mérjük az áram erősségét",
+  "expected_hint": "amperben",
+  "topic": "aram"
+ },
+ {
+  "prompt": "mit mérnek a szenzorok, az érzékelők",
+  "expected_hint": "környezetét méri",
+  "topic": "szenzor"
+ },
+ {
+  "prompt": "mire használják a gpio lábakat",
+  "expected_hint": "szabadon használható lába",
+  "topic": "gpio"
+ },
+ {
+  "prompt": "hogyan tanuljak meg forrasztani",
+  "expected_hint": "olvadt ónnal",
+  "topic": "forrasztas"
+ },
+ {
+  "prompt": "mire használják a tranzisztort",
+  "expected_hint": "vezérelt kapcsoló",
+  "topic": "tranzisztor"
+ },
+ {
+  "prompt": "miért merül le az akku",
+  "expected_hint": "kémiai energiából",
+  "topic": "elem"
+ },
+ {
+  "prompt": "miért vonzza a vasat a mágnes",
+  "expected_hint": "vonzza a vasat",
+  "topic": "magnes"
+ },
+ {
+  "prompt": "mire használják a raspberryt",
+  "expected_hint": "tenyérnyi",
+  "topic": "raspberry"
+ },
+ {
+  "prompt": "hogyan tanul egy neurális hálózat",
+  "expected_hint": "példákból tanul",
+  "topic": "neuronhalo"
+ },
+ {
+  "prompt": "hogyan tanul meg írni egy nyelvi modell",
+  "expected_hint": "szövegekből tanulja",
+  "topic": "nyelvi_modell"
+ },
+ {
+  "prompt": "mit tud a mesterséges intelligencia",
+  "expected_hint": "tanult mintákból",
+  "topic": "mi"
+ },
+ {
+  "prompt": "hogyan kezdjek el programozni",
+  "expected_hint": "utasítások írása",
+  "topic": "programozas"
+ },
+ {
+  "prompt": "melyik programnyelvet ajánlod",
+  "expected_hint": "könnyen tanulható",
+  "topic": "python"
+ },
+ {
+  "prompt": "miért ragyog a nap",
+  "expected_hint": "izzó csillag",
+  "topic": "nap"
+ },
+ {
+  "prompt": "mitől fényes a hold",
+  "expected_hint": "a föld kísérője",
+  "topic": "hold"
+ },
+ {
+  "prompt": "melyik a mi bolygónk",
+  "expected_hint": "a mi bolygónk",
+  "topic": "fold"
+ },
+ {
+  "prompt": "miért fénylenek a csillagok",
+  "expected_hint": "gázgömbök",
+  "topic": "csillagok"
+ },
+ {
+  "prompt": "mitől olyan kék az égbolt",
+  "expected_hint": "szétszórja",
+  "topic": "kek_eg"
+ },
+ {
+  "prompt": "miből lesz a szivárvány",
+  "expected_hint": "színekre bontják",
+  "topic": "szivarvany"
+ },
+ {
+  "prompt": "mitől esik az eső",
+  "expected_hint": "vízcseppjei",
+  "topic": "eso"
+ },
+ {
+  "prompt": "miből áll a hópehely",
+  "expected_hint": "jégkristályokból",
+  "topic": "ho"
+ },
+ {
+  "prompt": "mitől villámlik",
+  "expected_hint": "elektromos kisülés",
+  "topic": "villam"
+ },
+ {
+  "prompt": "mi a víz kémiai képlete",
+  "expected_hint": "hidrogénből",
+  "topic": "viz"
+ },
+ {
+  "prompt": "mitől nőnek a növények",
+  "expected_hint": "táplálékot",
+  "topic": "novenyek"
+ },
+ {
+  "prompt": "miért alszik sokat a cica",
+  "expected_hint": "félhomályban",
+  "topic": "macska"
+ },
+ {
+  "prompt": "milyen jól szagol a kutya",
+  "expected_hint": "remekül szagol",
+  "topic": "kutya"
+ },
+ {
+  "prompt": "honnan lesz a méz",
+  "expected_hint": "beporozzák",
+  "topic": "meh"
+ },
+ {
+  "prompt": "mondd meg magyarország fővárosát",
+  "expected_hint": "fővárosa budapest",
+  "topic": "budapest"
+ },
+ {
+  "prompt": "melyik magyarország legnagyobb tava",
+  "expected_hint": "legnagyobb tava",
+  "topic": "balaton"
+ },
+ {
+  "prompt": "melyik tengerbe folyik a duna",
+  "expected_hint": "leghosszabb folyója",
+  "topic": "duna"
+ }
+]

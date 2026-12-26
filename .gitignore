@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+kimenet/
+elozo/
+# saját hálózati beállítás, soha ne kerüljön ki
+firmware/morzsa/helyi.h
+*.bin
+*.elf
+*.map
+*.pt
