@@ -10,21 +10,22 @@ Magyarul válaszoló, parányi nyelvi modell, amely **teljes egészében egy ESP
 
 | | |
 |---|---|
-| Paraméterek | 206 445 |
-| A modell mérete | 220 788 bájt (int8) |
-| Tanítóanyag | 70 téma, 938 kérdés, témánként egy válasz |
-| Próbakérdések, amelyek nem szerepeltek a tanításban | 97/106 jó (92%) |
-| Ugyanez egyszerű szóstatisztikával, neuronháló nélkül | 87% |
-| Egy válasz ideje a hálózaton át | 3,7-4,9 másodperc |
-| Szabad memória működés közben | 41 KB (a morzsa.local név kezelése nélküli változaton mérve) |
-| Tanítás Raspberry Pi 5-ön, videokártya nélkül | 29 perc, terhelt gépen 47 perc |
+| Paraméterek | 246 420 |
+| A modell mérete | 265 068 bájt (int8) |
+| Tanítóanyag | 70 téma, 1899 kérdés, témánként egy válasz |
+| Próbakérdések, amelyek nem szerepeltek a tanításban | 99/106 jó (93%) |
+| Független vizsga, csak az új szóösszetételek | 236/297 jó (79%), a v0.1.0 modellje 168/297 (57%) |
+| Ugyanez egyszerű szóstatisztikával, neuronháló nélkül | 88%, illetve 71% |
+| Egy válasz ideje a hálózaton át | 3,7-4,9 másodperc (az első változaton mérve) |
+| Szabad memória működés közben | 41 KB (az első változaton mérve, a morzsa.local név kezelése nélkül) |
+| Tanítás Google Colabon, T4-es videokártyán | 104 másodperc |
 
 ## Mire ne számíts
 
 - **Nem gondolkodik és nem tud számolni.** Felismeri a témát, és betűnként előállítja a hozzá tanult választ.
 - Az ismeretlen kérdésre többnyire azt feleli, hogy nem tudja, de egy-egy ismerős szó félreviszi. A „hány lába van 4 kecskének?” kérdésre a chip lábairól beszél.
 - Előzményekre nem emlékszik, minden kérdés új beszélgetés.
-- A tanítóanyagot és a próbakérdéseket is AI (Claude Code) írta, ezért a mért pontosság valószínűleg jobb annál, amit élő beszélgetésben tapasztalsz.
+- A tanítóanyagot és a próbakérdéseket is AI (Claude Code) írta, ezért a mért pontosság valószínűleg jobb annál, amit élő beszélgetésben tapasztalsz. A 106 próbakérdés szerzője a tananyagot is ismerte, a független vizsgáé nem: ez magyarázza a két szám közti különbséget.
 
 ## Kipróbálás
 
@@ -46,7 +47,7 @@ A törlés a panel eredeti programját is eltünteti. Ha meg akarod tartani, el�
 
 Fix IP-címhez másold a `firmware/morzsa/helyi.pelda.h` fájlt `helyi.h` néven, és írd át.
 
-> **Kipróbálva:** AI-Thinker Black Board T5 (ESP-13), fix IP-címmel. A routertől kapott cím és a `morzsa.local` név lefordul, de valódi panelen még nem próbáltuk.
+> **Kipróbálva:** AI-Thinker Black Board T5 (ESP-13), fix IP-címmel. A routertől kapott cím és a `morzsa.local` név lefordul, de valódi panelen még nem próbáltuk. A mostani, 246 ezer paraméteres modell is csak számítógépen futott eddig, a panelen az első, kisebb változat működött.
 
 A felületen nincs jelszó, a hálózatodon bárki kérdezhet. Az internet felé ne nyisd meg.
 
@@ -58,7 +59,7 @@ A felületen nincs jelszó, a hálózatodon bárki kérdezhet. Az internet felé
 
 ## Saját témák tanítása
 
-1. Írd be a kérdéseket és a választ a `temak_beszelgetes.py` vagy a `temak_tudas.py` fájlba.
+1. Írd be a kérdéseket és a választ a `temak_beszelgetes.py` vagy a `temak_tudas.py` fájlba. Meglévő témához a `temak_bovites.py` fájlban adhatsz további kérdéseket.
 2. Futtasd ezeket:
 
 ```bash
@@ -69,6 +70,17 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m pytest tesztek
 bash fordit.sh
 ```
+
+Videokártyával a tanítás néhány perc, egy Raspberry Pi 5-ön becslés szerint nagyjából két óra (a `--lepes` kapcsolóval rövidíthető).
+
+### Hogyan választottuk ki a beállításokat
+
+A próbakérdéseket nem használtuk a válogatáshoz. Az eredeti 938 tanítókérdésből félretettünk 100-at, minden témából legalább egyet, és 82 tanítást mértünk rajtuk, beállításonként 4-8 futás átlagával:
+
+- **Az eredeti tananyagon semmilyen beállítás nem segített:** hat beállítás átlaga 72,0 és 73,2 között maradt, miközben egy-egy futás 69 és 75 között szórt.
+- **961 új tanítókérdés viszont igen:** ugyanazokkal a beállításokkal 79,2, hosszabb tanítással és nagyobb kötegekkel 82-85.
+
+A végleges modell egyetlen futás a teljes tananyagon, előre rögzített kiindulóponttal. A próbakérdéseket és a független vizsgát ezen futtattuk le. A korábbi modellek hibáit az új tanítókérdések írója ismerte a 106 próbakérdésen, a független vizsgát viszont nem látta.
 
 ## Hogyan működik
 

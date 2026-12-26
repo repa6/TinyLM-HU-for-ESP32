@@ -39,7 +39,7 @@ def test_main_kiirja_a_fajlokat(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(keszit, "MAPPA", tmp_path)
     keszit.main()
     assert "RENDBEN" in capsys.readouterr().out
-    assert len(json.loads((tmp_path / "tanito-adat.json").read_text(encoding="utf-8"))) == 938
+    assert len(json.loads((tmp_path / "tanito-adat.json").read_text(encoding="utf-8"))) == len(keszit.osszeallit()[0])
 
 def test_main_hibanal_nem_ir(tmp_path, monkeypatch):
     monkeypatch.setattr(keszit, "MAPPA", tmp_path)
@@ -47,3 +47,7 @@ def test_main_hibanal_nem_ir(tmp_path, monkeypatch):
     with pytest.raises(SystemExit):
         keszit.main()
     assert list(tmp_path.iterdir()) == []
+
+def test_csak_uj_kiszuri_a_mar_tanult_szavakat():
+    vizsga = [dict(topic="rele", prompt="az a relé mi"), dict(topic="rele", prompt="mire jó a relé")]
+    assert keszit.csak_uj(vizsga, [sor()]) == vizsga[1:]

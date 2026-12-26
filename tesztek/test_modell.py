@@ -50,3 +50,25 @@ def test_fejlec_meretei(szotar):
     szoveg = exportal.fejlec(t, szotar, exportal.Chip(t, szotar))
     assert "WORD_COUNT=%d, WORD_DIM=%d" % (len(szotar), WD) in szoveg
     assert "WE_Q[%d]" % (len(szotar) * WD) in szoveg
+
+def test_szokieses_sosem_hagy_ures_vagy_csupa_ismeretlen_kerdest():
+    random.seed(5)
+    sorok = [tanit.szokieses([7, 8, 9], .6) for _ in range(300)]
+    assert all(len(s) == 3 and any(w != UNK for w in s) for s in sorok)
+    assert any(UNK in s for s in sorok)
+    assert tanit.szokieses([7, 8], .6) == [7, 8]
+
+def test_atlagolas_a_halo_fele_kozelit(szotar):
+    halo = Morzsa(len(szotar))
+    atlag = {k: torch.zeros_like(v) for k, v in halo.state_dict().items()}
+    uj = tanit.atlagol(atlag, halo, .5)
+    assert all(torch.allclose(uj[k], v * .5) for k, v in halo.state_dict().items())
+    assert all(v.abs().sum() == 0 for v in atlag.values())
+
+def test_rovid_tanitas_vegigfut_es_ment(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(tanit, "KIMENET", tmp_path)
+    monkeypatch.setattr("sys.argv", ["tanit.py", "--lepes", "2"])
+    tanit.main()
+    pont = torch.load(tmp_path / "morzsa.pt", weights_only=True)
+    assert pont["words"][:2] == ["<pad>", "<unk>"]
+    assert "PRÓBAKÉRDÉS" not in capsys.readouterr().out

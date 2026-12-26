@@ -1,0 +1,1778 @@
+[
+ {
+  "topic": "koszones",
+  "prompt": "jó reggelt!"
+ },
+ {
+  "topic": "koszones",
+  "prompt": "szia morzsa!"
+ },
+ {
+  "topic": "koszones",
+  "prompt": "üdv, van itt valaki?"
+ },
+ {
+  "topic": "koszones",
+  "prompt": "na csá, itt vagyok"
+ },
+ {
+  "topic": "koszones",
+  "prompt": "helló"
+ },
+ {
+  "topic": "koszones",
+  "prompt": "jó napot kívánok"
+ },
+ {
+  "topic": "hogy_vagy",
+  "prompt": "minden oké nálad?"
+ },
+ {
+  "topic": "hogy_vagy",
+  "prompt": "hogy telik a napod"
+ },
+ {
+  "topic": "hogy_vagy",
+  "prompt": "mizu"
+ },
+ {
+  "topic": "hogy_vagy",
+  "prompt": "mi újság veled"
+ },
+ {
+  "topic": "hogy_vagy",
+  "prompt": "hogy szolgál az egészséged"
+ },
+ {
+  "topic": "hogy_vagy",
+  "prompt": "hogy vagy ma"
+ },
+ {
+  "topic": "nev",
+  "prompt": "kivel beszélek most"
+ },
+ {
+  "topic": "nev",
+  "prompt": "ki vagy te"
+ },
+ {
+  "topic": "nev",
+  "prompt": "bemutatkoznál, kérlek?"
+ },
+ {
+  "topic": "nev",
+  "prompt": "hogy hívnak"
+ },
+ {
+  "topic": "nev",
+  "prompt": "mi a neved"
+ },
+ {
+  "topic": "nev",
+  "prompt": "hogyan szólíthatlak"
+ },
+ {
+  "topic": "mit_tudsz",
+  "prompt": "mihez értesz"
+ },
+ {
+  "topic": "mit_tudsz",
+  "prompt": "milyen képességeid vannak"
+ },
+ {
+  "topic": "mit_tudsz",
+  "prompt": "mit érdemes tőled kérdezni"
+ },
+ {
+  "topic": "mit_tudsz",
+  "prompt": "miben tudsz segíteni"
+ },
+ {
+  "topic": "mit_tudsz",
+  "prompt": "mire vagy jó"
+ },
+ {
+  "topic": "mit_tudsz",
+  "prompt": "miről lehet veled beszélgetni"
+ },
+ {
+  "topic": "hol_futsz",
+  "prompt": "merre vagy most"
+ },
+ {
+  "topic": "hol_futsz",
+  "prompt": "hol tartanak téged"
+ },
+ {
+  "topic": "hol_futsz",
+  "prompt": "mi az otthonod"
+ },
+ {
+  "topic": "hol_futsz",
+  "prompt": "honnan írsz nekem"
+ },
+ {
+  "topic": "hol_futsz",
+  "prompt": "hol voltál, mielőtt bekapcsoltak"
+ },
+ {
+  "topic": "hol_futsz",
+  "prompt": "hol laksz"
+ },
+ {
+  "topic": "internet",
+  "prompt": "online vagy?"
+ },
+ {
+  "topic": "internet",
+  "prompt": "a felhőben számolsz?"
+ },
+ {
+  "topic": "internet",
+  "prompt": "kell neked net a működéshez"
+ },
+ {
+  "topic": "internet",
+  "prompt": "akkor is válaszolsz, ha elmegy a net?"
+ },
+ {
+  "topic": "internet",
+  "prompt": "rá vagy kötve a világhálóra"
+ },
+ {
+  "topic": "internet",
+  "prompt": "egy távoli szerverről jönnek a válaszaid?"
+ },
+ {
+  "topic": "tanulas",
+  "prompt": "honnan tudsz ilyen jól magyarul"
+ },
+ {
+  "topic": "tanulas",
+  "prompt": "hol képeztek ki"
+ },
+ {
+  "topic": "tanulas",
+  "prompt": "szoktál még új dolgokat tanulni"
+ },
+ {
+  "topic": "tanulas",
+  "prompt": "miből tanultál"
+ },
+ {
+  "topic": "tanulas",
+  "prompt": "honnan van a tudásod"
+ },
+ {
+  "topic": "tanulas",
+  "prompt": "hogyan tanultál meg beszélni"
+ },
+ {
+  "topic": "meret",
+  "prompt": "hány számból állsz"
+ },
+ {
+  "topic": "meret",
+  "prompt": "sok súly van benned?"
+ },
+ {
+  "topic": "meret",
+  "prompt": "nagy modell vagy?"
+ },
+ {
+  "topic": "meret",
+  "prompt": "mekkora vagy"
+ },
+ {
+  "topic": "meret",
+  "prompt": "mennyire vagy kicsi"
+ },
+ {
+  "topic": "meret",
+  "prompt": "hány paraméteres vagy"
+ },
+ {
+  "topic": "emlekezet",
+  "prompt": "tudod még a nevemet?"
+ },
+ {
+  "topic": "emlekezet",
+  "prompt": "miről beszéltünk tegnap"
+ },
+ {
+  "topic": "emlekezet",
+  "prompt": "megjegyzed, amit írok?"
+ },
+ {
+  "topic": "emlekezet",
+  "prompt": "emlékszel rám?"
+ },
+ {
+  "topic": "emlekezet",
+  "prompt": "mit kérdeztem az előbb"
+ },
+ {
+  "topic": "emlekezet",
+  "prompt": "el szoktad menteni a beszélgetéseinket"
+ },
+ {
+  "topic": "erzesek",
+  "prompt": "tudsz szeretni?"
+ },
+ {
+  "topic": "erzesek",
+  "prompt": "érzel fájdalmat?"
+ },
+ {
+  "topic": "erzesek",
+  "prompt": "rossz neked, ha kikapcsolnak?"
+ },
+ {
+  "topic": "erzesek",
+  "prompt": "voltál már szerelmes"
+ },
+ {
+  "topic": "erzesek",
+  "prompt": "vannak érzéseid?"
+ },
+ {
+  "topic": "erzesek",
+  "prompt": "szoktál félni"
+ },
+ {
+  "topic": "ember_e",
+  "prompt": "ember vagy vagy gép"
+ },
+ {
+  "topic": "ember_e",
+  "prompt": "csak egy szoftver vagy, ugye?"
+ },
+ {
+  "topic": "ember_e",
+  "prompt": "igazi személy ül a túloldalon?"
+ },
+ {
+  "topic": "ember_e",
+  "prompt": "valódi ember válaszol nekem?"
+ },
+ {
+  "topic": "ember_e",
+  "prompt": "robot vagy?"
+ },
+ {
+  "topic": "ember_e",
+  "prompt": "te élőlény vagy?"
+ },
+ {
+  "topic": "tevedes",
+  "prompt": "szoktál hibázni"
+ },
+ {
+  "topic": "tevedes",
+  "prompt": "előfordul, hogy butaságot írsz"
+ },
+ {
+  "topic": "tevedes",
+  "prompt": "megbízhatok a válaszaidban?"
+ },
+ {
+  "topic": "tevedes",
+  "prompt": "ellenőrizzem, amit mondasz?"
+ },
+ {
+  "topic": "tevedes",
+  "prompt": "biztos vagy ebben?"
+ },
+ {
+  "topic": "tevedes",
+  "prompt": "mindig igazat mondasz?"
+ },
+ {
+  "topic": "koszonom",
+  "prompt": "hálás vagyok a segítségért"
+ },
+ {
+  "topic": "koszonom",
+  "prompt": "kösz, ez jól jött"
+ },
+ {
+  "topic": "koszonom",
+  "prompt": "köszi szépen"
+ },
+ {
+  "topic": "koszonom",
+  "prompt": "köszönöm a választ"
+ },
+ {
+  "topic": "koszonom",
+  "prompt": "ezer hála!"
+ },
+ {
+  "topic": "koszonom",
+  "prompt": "nagyon köszönöm!"
+ },
+ {
+  "topic": "elkoszones",
+  "prompt": "viszlát!"
+ },
+ {
+  "topic": "elkoszones",
+  "prompt": "na megyek, szia"
+ },
+ {
+  "topic": "elkoszones",
+  "prompt": "mára ennyi volt, holnap folytatjuk"
+ },
+ {
+  "topic": "elkoszones",
+  "prompt": "most mennem kell"
+ },
+ {
+  "topic": "elkoszones",
+  "prompt": "viszontlátásra"
+ },
+ {
+  "topic": "elkoszones",
+  "prompt": "majd még dumálunk, pá"
+ },
+ {
+  "topic": "jo_ejt",
+  "prompt": "ideje ágyba bújnom"
+ },
+ {
+  "topic": "jo_ejt",
+  "prompt": "megyek aludni"
+ },
+ {
+  "topic": "jo_ejt",
+  "prompt": "lefekszem, reggel találkozunk"
+ },
+ {
+  "topic": "jo_ejt",
+  "prompt": "jó éjt!"
+ },
+ {
+  "topic": "jo_ejt",
+  "prompt": "jó éjszakát, morzsa"
+ },
+ {
+  "topic": "jo_ejt",
+  "prompt": "szép álmokat"
+ },
+ {
+  "topic": "idojaras",
+  "prompt": "milyen idő lesz holnap"
+ },
+ {
+  "topic": "idojaras",
+  "prompt": "hideg lesz a hétvégén?"
+ },
+ {
+  "topic": "idojaras",
+  "prompt": "hány fok van kint"
+ },
+ {
+  "topic": "idojaras",
+  "prompt": "mit mond a meteorológia"
+ },
+ {
+  "topic": "idojaras",
+  "prompt": "kell ma esernyő?"
+ },
+ {
+  "topic": "idojaras",
+  "prompt": "esik most odakint?"
+ },
+ {
+  "topic": "pontos_ido",
+  "prompt": "melyik évben járunk"
+ },
+ {
+  "topic": "pontos_ido",
+  "prompt": "mennyi az idő"
+ },
+ {
+  "topic": "pontos_ido",
+  "prompt": "hányadika van ma"
+ },
+ {
+  "topic": "pontos_ido",
+  "prompt": "milyen nap van ma"
+ },
+ {
+  "topic": "pontos_ido",
+  "prompt": "megmondanád a pontos időt?"
+ },
+ {
+  "topic": "pontos_ido",
+  "prompt": "hány óra van"
+ },
+ {
+  "topic": "vicc",
+  "prompt": "nevettess meg!"
+ },
+ {
+  "topic": "vicc",
+  "prompt": "tudsz valami jó poént?"
+ },
+ {
+  "topic": "vicc",
+  "prompt": "mondj egy viccet"
+ },
+ {
+  "topic": "vicc",
+  "prompt": "süss el egy tréfát"
+ },
+ {
+  "topic": "vicc",
+  "prompt": "mesélj valami vicceset"
+ },
+ {
+  "topic": "vicc",
+  "prompt": "valami humorosat kérek"
+ },
+ {
+  "topic": "mese",
+  "prompt": "van egy jó sztorid gyerekeknek?"
+ },
+ {
+  "topic": "mese",
+  "prompt": "mondj egy mesét"
+ },
+ {
+  "topic": "mese",
+  "prompt": "hol volt, hol nem volt, folytasd!"
+ },
+ {
+  "topic": "mese",
+  "prompt": "mesélj valamit"
+ },
+ {
+  "topic": "mese",
+  "prompt": "találj ki egy rövid történetet"
+ },
+ {
+  "topic": "mese",
+  "prompt": "kérek egy esti mesét"
+ },
+ {
+  "topic": "dicseret",
+  "prompt": "ügyes vagy!"
+ },
+ {
+  "topic": "dicseret",
+  "prompt": "nagyon cuki vagy"
+ },
+ {
+  "topic": "dicseret",
+  "prompt": "de okos vagy"
+ },
+ {
+  "topic": "dicseret",
+  "prompt": "ez szuper válasz volt"
+ },
+ {
+  "topic": "dicseret",
+  "prompt": "le a kalappal előtted"
+ },
+ {
+  "topic": "dicseret",
+  "prompt": "büszke vagyok rád"
+ },
+ {
+  "topic": "sertes",
+  "prompt": "utállak"
+ },
+ {
+  "topic": "sertes",
+  "prompt": "csalódtam benned"
+ },
+ {
+  "topic": "sertes",
+  "prompt": "semmi hasznodat nem veszem"
+ },
+ {
+  "topic": "sertes",
+  "prompt": "hülye vagy"
+ },
+ {
+  "topic": "sertes",
+  "prompt": "ez borzasztó válasz volt"
+ },
+ {
+  "topic": "sertes",
+  "prompt": "te egy idióta gép vagy"
+ },
+ {
+  "topic": "unatkozom",
+  "prompt": "mivel üssem el az időt"
+ },
+ {
+  "topic": "unatkozom",
+  "prompt": "olyan uncsi ez a délután"
+ },
+ {
+  "topic": "unatkozom",
+  "prompt": "mit barkácsoljak ma"
+ },
+ {
+  "topic": "unatkozom",
+  "prompt": "unatkozom"
+ },
+ {
+  "topic": "unatkozom",
+  "prompt": "adj ötletet, mivel foglaljam el magam"
+ },
+ {
+  "topic": "unatkozom",
+  "prompt": "nincs mit csinálnom"
+ },
+ {
+  "topic": "faradt",
+  "prompt": "nincs már semmi energiám"
+ },
+ {
+  "topic": "faradt",
+  "prompt": "fáradt vagyok"
+ },
+ {
+  "topic": "faradt",
+  "prompt": "nagyon álmos vagyok"
+ },
+ {
+  "topic": "faradt",
+  "prompt": "alig bírom nyitva tartani a szemem"
+ },
+ {
+  "topic": "faradt",
+  "prompt": "hosszú napom volt, hulla vagyok"
+ },
+ {
+  "topic": "faradt",
+  "prompt": "teljesen kimerültem"
+ },
+ {
+  "topic": "szomoru",
+  "prompt": "rossz napom van"
+ },
+ {
+  "topic": "szomoru",
+  "prompt": "sírni tudnék"
+ },
+ {
+  "topic": "szomoru",
+  "prompt": "szomorú vagyok"
+ },
+ {
+  "topic": "szomoru",
+  "prompt": "nagyon magányos vagyok"
+ },
+ {
+  "topic": "szomoru",
+  "prompt": "el vagyok keseredve"
+ },
+ {
+  "topic": "szomoru",
+  "prompt": "szakított velem a barátnőm"
+ },
+ {
+  "topic": "boldog",
+  "prompt": "végre minden sikerül"
+ },
+ {
+  "topic": "boldog",
+  "prompt": "jó kedvem van ma"
+ },
+ {
+  "topic": "boldog",
+  "prompt": "boldog vagyok"
+ },
+ {
+  "topic": "boldog",
+  "prompt": "képzeld, felvettek az egyetemre!"
+ },
+ {
+  "topic": "boldog",
+  "prompt": "madarat lehetne fogatni velem"
+ },
+ {
+  "topic": "boldog",
+  "prompt": "szuper napom volt"
+ },
+ {
+  "topic": "kedvenc_szin",
+  "prompt": "mi a kedvenc színed"
+ },
+ {
+  "topic": "kedvenc_szin",
+  "prompt": "milyen színűre festenéd a szobádat"
+ },
+ {
+  "topic": "kedvenc_szin",
+  "prompt": "melyik színt szereted a legjobban"
+ },
+ {
+  "topic": "kedvenc_szin",
+  "prompt": "milyen színű led villog rajtad"
+ },
+ {
+  "topic": "kedvenc_szin",
+  "prompt": "a pirosat vagy a kéket szereted jobban"
+ },
+ {
+  "topic": "kedvenc_szin",
+  "prompt": "van olyan szín, ami tetszik neked?"
+ },
+ {
+  "topic": "kedvenc_etel",
+  "prompt": "mit ebédeltél ma"
+ },
+ {
+  "topic": "kedvenc_etel",
+  "prompt": "szereted a pizzát?"
+ },
+ {
+  "topic": "kedvenc_etel",
+  "prompt": "éhes vagy?"
+ },
+ {
+  "topic": "kedvenc_etel",
+  "prompt": "mi a kedvenc ételed"
+ },
+ {
+  "topic": "kedvenc_etel",
+  "prompt": "mi a kedvenc kajád"
+ },
+ {
+  "topic": "kedvenc_etel",
+  "prompt": "mit szoktál enni"
+ },
+ {
+  "topic": "titok",
+  "prompt": "mondj valamit, amit senki sem tud rólad"
+ },
+ {
+  "topic": "titok",
+  "prompt": "mit titkolsz előlem"
+ },
+ {
+  "topic": "titok",
+  "prompt": "tényleg érted, amit írok?"
+ },
+ {
+  "topic": "titok",
+  "prompt": "árulj el egy titkot"
+ },
+ {
+  "topic": "titok",
+  "prompt": "valld be, mit rejtegetsz"
+ },
+ {
+  "topic": "titok",
+  "prompt": "van valami titkod?"
+ },
+ {
+  "topic": "kor",
+  "prompt": "mióta létezel"
+ },
+ {
+  "topic": "kor",
+  "prompt": "mikor születtél"
+ },
+ {
+  "topic": "kor",
+  "prompt": "melyik évben gyártottak"
+ },
+ {
+  "topic": "kor",
+  "prompt": "hány éves vagy"
+ },
+ {
+  "topic": "kor",
+  "prompt": "te fiatalabb vagy nálam?"
+ },
+ {
+  "topic": "kor",
+  "prompt": "öreg vagy már?"
+ },
+ {
+  "topic": "esp8266",
+  "prompt": "mit tud az esp8266"
+ },
+ {
+  "topic": "esp8266",
+  "prompt": "mire használják az esp8266-ot"
+ },
+ {
+  "topic": "esp8266",
+  "prompt": "mi az az esp8266"
+ },
+ {
+  "topic": "esp8266",
+  "prompt": "van wifi az esp8266-ban?"
+ },
+ {
+  "topic": "esp8266",
+  "prompt": "mesélj az esp8266 chipről"
+ },
+ {
+  "topic": "esp8266",
+  "prompt": "drága egy esp8266?"
+ },
+ {
+  "topic": "mikrovezerlo",
+  "prompt": "mi az a mikrovezérlő"
+ },
+ {
+  "topic": "mikrovezerlo",
+  "prompt": "mi irányítja belülről a mosógépet"
+ },
+ {
+  "topic": "mikrovezerlo",
+  "prompt": "mire jó egy mikrokontroller"
+ },
+ {
+  "topic": "mikrovezerlo",
+  "prompt": "elmagyaráznád, mit csinál a mikrokontroller?"
+ },
+ {
+  "topic": "mikrovezerlo",
+  "prompt": "számítógépnek számít egy mikrovezérlő?"
+ },
+ {
+  "topic": "mikrovezerlo",
+  "prompt": "hol használnak mikrovezérlőket"
+ },
+ {
+  "topic": "ram",
+  "prompt": "a gép munkamemóriája mire való"
+ },
+ {
+  "topic": "ram",
+  "prompt": "mit tárol a gép a ramban"
+ },
+ {
+  "topic": "ram",
+  "prompt": "kikapcsolás után mi marad a ramban"
+ },
+ {
+  "topic": "ram",
+  "prompt": "miért kell sok ram a számítógépbe"
+ },
+ {
+  "topic": "ram",
+  "prompt": "mi az a ram"
+ },
+ {
+  "topic": "ram",
+  "prompt": "gyors a ram?"
+ },
+ {
+  "topic": "flash",
+  "prompt": "mi őrzi meg az adatokat áram nélkül"
+ },
+ {
+  "topic": "flash",
+  "prompt": "a pendrive milyen memóriát használ"
+ },
+ {
+  "topic": "flash",
+  "prompt": "kikapcsoláskor törlődik a flash?"
+ },
+ {
+  "topic": "flash",
+  "prompt": "megmarad a tudásod, ha kihúzlak a konnektorból?"
+ },
+ {
+  "topic": "flash",
+  "prompt": "hol tárolod a tudásodat"
+ },
+ {
+  "topic": "flash",
+  "prompt": "mi az a flash memória"
+ },
+ {
+  "topic": "wifi",
+  "prompt": "hogy jut el a net kábel nélkül a telefonomra"
+ },
+ {
+  "topic": "wifi",
+  "prompt": "mi az a vezeték nélküli hálózat"
+ },
+ {
+  "topic": "wifi",
+  "prompt": "kell kábel a wifihez?"
+ },
+ {
+  "topic": "wifi",
+  "prompt": "milyen hullámokat használ a wifi"
+ },
+ {
+  "topic": "wifi",
+  "prompt": "mi az a wifi"
+ },
+ {
+  "topic": "wifi",
+  "prompt": "hogyan működik a wi-fi"
+ },
+ {
+  "topic": "led",
+  "prompt": "hogyan ad fényt egy led"
+ },
+ {
+  "topic": "led",
+  "prompt": "energiatakarékosak a ledek?"
+ },
+ {
+  "topic": "led",
+  "prompt": "mitől világít a led"
+ },
+ {
+  "topic": "led",
+  "prompt": "sokat fogyaszt egy led?"
+ },
+ {
+  "topic": "led",
+  "prompt": "mire használnak ledeket"
+ },
+ {
+  "topic": "led",
+  "prompt": "mi az a led"
+ },
+ {
+  "topic": "led_villogtatas",
+  "prompt": "szeretném, ha pislogna a ledem"
+ },
+ {
+  "topic": "led_villogtatas",
+  "prompt": "mit írjak a kódba, hogy villogjon a led"
+ },
+ {
+  "topic": "led_villogtatas",
+  "prompt": "hogyan kapcsolgassam a ledet ki-be"
+ },
+ {
+  "topic": "led_villogtatas",
+  "prompt": "hogyan villogtassak egy ledet"
+ },
+ {
+  "topic": "led_villogtatas",
+  "prompt": "villogó fényt akarok csinálni, segítesz?"
+ },
+ {
+  "topic": "led_villogtatas",
+  "prompt": "hogy írjak villogó ledes programot"
+ },
+ {
+  "topic": "rele",
+  "prompt": "mi az a relé"
+ },
+ {
+  "topic": "rele",
+  "prompt": "relével is lehet lámpát kapcsolni?"
+ },
+ {
+  "topic": "rele",
+  "prompt": "hogyan működik egy relé"
+ },
+ {
+  "topic": "rele",
+  "prompt": "mire használják a relét"
+ },
+ {
+  "topic": "rele",
+  "prompt": "miért kattog a relé"
+ },
+ {
+  "topic": "rele",
+  "prompt": "kis jellel hogyan kapcsoljak be egy nagy motort"
+ },
+ {
+  "topic": "ellenallas",
+  "prompt": "mi fogja vissza az áramot az áramkörben"
+ },
+ {
+  "topic": "ellenallas",
+  "prompt": "mi az az ellenállás"
+ },
+ {
+  "topic": "ellenallas",
+  "prompt": "miért kell ellenállás a led elé"
+ },
+ {
+  "topic": "ellenallas",
+  "prompt": "mit csinál egy ellenállás"
+ },
+ {
+  "topic": "ellenallas",
+  "prompt": "mivel védjem meg a ledet a kiégéstől"
+ },
+ {
+  "topic": "ellenallas",
+  "prompt": "mi történik, ha kihagyom az ellenállást"
+ },
+ {
+  "topic": "feszultseg",
+  "prompt": "mit mutat a voltmérő"
+ },
+ {
+  "topic": "feszultseg",
+  "prompt": "miben mérik a feszültséget"
+ },
+ {
+  "topic": "feszultseg",
+  "prompt": "mit jelent a volt"
+ },
+ {
+  "topic": "feszultseg",
+  "prompt": "hogyan képzeljem el a feszültséget"
+ },
+ {
+  "topic": "feszultseg",
+  "prompt": "mi hajtja az áramot a vezetékben"
+ },
+ {
+  "topic": "feszultseg",
+  "prompt": "mi az a feszültség"
+ },
+ {
+  "topic": "aram",
+  "prompt": "mi mozog a drótban, amikor ég a lámpa"
+ },
+ {
+  "topic": "aram",
+  "prompt": "mi folyik a vezetékben"
+ },
+ {
+  "topic": "aram",
+  "prompt": "elmondanád, mi az elektromosság?"
+ },
+ {
+  "topic": "aram",
+  "prompt": "miben mérjük az áramerősséget"
+ },
+ {
+  "topic": "aram",
+  "prompt": "mi az az áram"
+ },
+ {
+  "topic": "aram",
+  "prompt": "mit jelent az amper"
+ },
+ {
+  "topic": "szenzor",
+  "prompt": "mire jó egy érzékelő"
+ },
+ {
+  "topic": "szenzor",
+  "prompt": "mi az a szenzor"
+ },
+ {
+  "topic": "szenzor",
+  "prompt": "mit mérnek a szenzorok"
+ },
+ {
+  "topic": "szenzor",
+  "prompt": "hogyan érzékeli a gép a fényt"
+ },
+ {
+  "topic": "szenzor",
+  "prompt": "mivel mérhetem a szoba hőmérsékletét"
+ },
+ {
+  "topic": "szenzor",
+  "prompt": "honnan tudja a telefon, hogy sötét van"
+ },
+ {
+  "topic": "gpio",
+  "prompt": "hogyan használjam a chip szabad lábait"
+ },
+ {
+  "topic": "gpio",
+  "prompt": "mit lehet kötni a gpio lábra"
+ },
+ {
+  "topic": "gpio",
+  "prompt": "hogyan küldjek jelet a chipből egy másik eszköznek"
+ },
+ {
+  "topic": "gpio",
+  "prompt": "mire valók a chip lábai"
+ },
+ {
+  "topic": "gpio",
+  "prompt": "mi az a gpio"
+ },
+ {
+  "topic": "gpio",
+  "prompt": "bemenet és kimenet is lehet egy gpio?"
+ },
+ {
+  "topic": "forrasztas",
+  "prompt": "mivel rögzítsem az alkatrészeket a panelre"
+ },
+ {
+  "topic": "forrasztas",
+  "prompt": "megégethetem magam forrasztás közben?"
+ },
+ {
+  "topic": "forrasztas",
+  "prompt": "mire jó a páka"
+ },
+ {
+  "topic": "forrasztas",
+  "prompt": "hogyan kell forrasztani"
+ },
+ {
+  "topic": "forrasztas",
+  "prompt": "minek az ón az elektronikához"
+ },
+ {
+  "topic": "forrasztas",
+  "prompt": "mi az a forrasztás"
+ },
+ {
+  "topic": "tranzisztor",
+  "prompt": "sok tranzisztor van egy chipben?"
+ },
+ {
+  "topic": "tranzisztor",
+  "prompt": "mire való a tranzisztor"
+ },
+ {
+  "topic": "tranzisztor",
+  "prompt": "hogyan kapcsol egy tranzisztor"
+ },
+ {
+  "topic": "tranzisztor",
+  "prompt": "miből van több milliárd egy processzorban"
+ },
+ {
+  "topic": "tranzisztor",
+  "prompt": "mi az a tranzisztor"
+ },
+ {
+  "topic": "tranzisztor",
+  "prompt": "melyik apró kapcsolókból épülnek fel a chipek"
+ },
+ {
+  "topic": "elem",
+  "prompt": "hogyan működik az elem"
+ },
+ {
+  "topic": "elem",
+  "prompt": "mi a különbség elem és akku között"
+ },
+ {
+  "topic": "elem",
+  "prompt": "honnan jön az áram a ceruzaelemből"
+ },
+ {
+  "topic": "elem",
+  "prompt": "mi az az akkumulátor"
+ },
+ {
+  "topic": "elem",
+  "prompt": "fel lehet tölteni az elemet?"
+ },
+ {
+  "topic": "elem",
+  "prompt": "mi van az elemben, ami áramot ad"
+ },
+ {
+  "topic": "magnes",
+  "prompt": "hány pólusa van egy mágnesnek"
+ },
+ {
+  "topic": "magnes",
+  "prompt": "mit vonz a mágnes"
+ },
+ {
+  "topic": "magnes",
+  "prompt": "mi az a mágnes"
+ },
+ {
+  "topic": "magnes",
+  "prompt": "hogyan működik a mágnes"
+ },
+ {
+  "topic": "magnes",
+  "prompt": "miért tapad a mágnes a hűtőre"
+ },
+ {
+  "topic": "magnes",
+  "prompt": "melyik fémet húzza magához a mágnes"
+ },
+ {
+  "topic": "raspberry",
+  "prompt": "mi az a raspberry pi"
+ },
+ {
+  "topic": "raspberry",
+  "prompt": "mekkora egy raspberry pi"
+ },
+ {
+  "topic": "raspberry",
+  "prompt": "erősebb nálad a raspberry pi?"
+ },
+ {
+  "topic": "raspberry",
+  "prompt": "rendes számítógép a raspberry?"
+ },
+ {
+  "topic": "raspberry",
+  "prompt": "mire jó egy raspberry"
+ },
+ {
+  "topic": "raspberry",
+  "prompt": "hallottál már a raspberry piről?"
+ },
+ {
+  "topic": "neuronhalo",
+  "prompt": "miért kell sok példa egy neuronhálónak"
+ },
+ {
+  "topic": "neuronhalo",
+  "prompt": "olyan a neuronháló, mint az agy?"
+ },
+ {
+  "topic": "neuronhalo",
+  "prompt": "hogyan tanul egy neurális háló"
+ },
+ {
+  "topic": "neuronhalo",
+  "prompt": "mi változik a neuronhálóban tanítás közben"
+ },
+ {
+  "topic": "neuronhalo",
+  "prompt": "mi az a neuronháló"
+ },
+ {
+  "topic": "neuronhalo",
+  "prompt": "hogyan működnek a neurális hálózatok"
+ },
+ {
+  "topic": "nyelvi_modell",
+  "prompt": "mi az a nyelvi modell"
+ },
+ {
+  "topic": "nyelvi_modell",
+  "prompt": "mi az az llm"
+ },
+ {
+  "topic": "nyelvi_modell",
+  "prompt": "mit tanul meg egy nyelvi modell a szövegekből"
+ },
+ {
+  "topic": "nyelvi_modell",
+  "prompt": "hogyan találja ki a modell a következő szót"
+ },
+ {
+  "topic": "nyelvi_modell",
+  "prompt": "hogyan működik egy nyelvi modell"
+ },
+ {
+  "topic": "nyelvi_modell",
+  "prompt": "honnan tudja a chatgpt, mit írjon"
+ },
+ {
+  "topic": "mi",
+  "prompt": "mitől intelligens egy gép"
+ },
+ {
+  "topic": "mi",
+  "prompt": "elmagyaráznád röviden a mesterséges intelligenciát?"
+ },
+ {
+  "topic": "mi",
+  "prompt": "hogyan old meg feladatokat az ai"
+ },
+ {
+  "topic": "mi",
+  "prompt": "mit jelent az ai"
+ },
+ {
+  "topic": "mi",
+  "prompt": "mi az a mesterséges intelligencia"
+ },
+ {
+  "topic": "mi",
+  "prompt": "mire jó a mesterséges intelligencia"
+ },
+ {
+  "topic": "programozas",
+  "prompt": "mit csinál egy programozó"
+ },
+ {
+  "topic": "programozas",
+  "prompt": "hogyan mondjam meg a gépnek, mit csináljon"
+ },
+ {
+  "topic": "programozas",
+  "prompt": "hogyan kezdjek el programozni"
+ },
+ {
+  "topic": "programozas",
+  "prompt": "szeretnék megtanulni kódolni"
+ },
+ {
+  "topic": "programozas",
+  "prompt": "mi az a programozás"
+ },
+ {
+  "topic": "programozas",
+  "prompt": "nehéz programozni?"
+ },
+ {
+  "topic": "python",
+  "prompt": "melyik programnyelvet tanuljam meg először"
+ },
+ {
+  "topic": "python",
+  "prompt": "milyen programnyelvvel tanítottak téged"
+ },
+ {
+  "topic": "python",
+  "prompt": "nehéz a python?"
+ },
+ {
+  "topic": "python",
+  "prompt": "mi az a python"
+ },
+ {
+  "topic": "python",
+  "prompt": "mit gondolsz a pythonról"
+ },
+ {
+  "topic": "python",
+  "prompt": "érdemes pythonnal kezdeni?"
+ },
+ {
+  "topic": "nap",
+  "prompt": "miért süt a nap"
+ },
+ {
+  "topic": "nap",
+  "prompt": "honnan kapja a föld a meleget"
+ },
+ {
+  "topic": "nap",
+  "prompt": "a nap csillag vagy bolygó"
+ },
+ {
+  "topic": "nap",
+  "prompt": "mennyire forró a nap"
+ },
+ {
+  "topic": "nap",
+  "prompt": "mi az a nap"
+ },
+ {
+  "topic": "nap",
+  "prompt": "mesélj a napról"
+ },
+ {
+  "topic": "hold",
+  "prompt": "mi az a hold"
+ },
+ {
+  "topic": "hold",
+  "prompt": "mesélj a holdról"
+ },
+ {
+  "topic": "hold",
+  "prompt": "van saját fénye a holdnak?"
+ },
+ {
+  "topic": "hold",
+  "prompt": "honnan jön a holdfény"
+ },
+ {
+  "topic": "hold",
+  "prompt": "miért világít a hold"
+ },
+ {
+  "topic": "hold",
+  "prompt": "mi kering a föld körül"
+ },
+ {
+  "topic": "fold",
+  "prompt": "mesélj a földről"
+ },
+ {
+  "topic": "fold",
+  "prompt": "mit tudsz a bolygónkról"
+ },
+ {
+  "topic": "fold",
+  "prompt": "mennyi idő alatt kerüli meg a föld a napot"
+ },
+ {
+  "topic": "fold",
+  "prompt": "mi körül kering a föld"
+ },
+ {
+  "topic": "fold",
+  "prompt": "miért 365 nap egy év"
+ },
+ {
+  "topic": "fold",
+  "prompt": "milyen bolygón élünk"
+ },
+ {
+  "topic": "csillagok",
+  "prompt": "miből vannak a csillagok"
+ },
+ {
+  "topic": "csillagok",
+  "prompt": "mi az a sok fénylő pont az éjszakai égen"
+ },
+ {
+  "topic": "csillagok",
+  "prompt": "mik azok a csillagok"
+ },
+ {
+  "topic": "csillagok",
+  "prompt": "messze vannak a csillagok?"
+ },
+ {
+  "topic": "csillagok",
+  "prompt": "melyik csillag van hozzánk a legközelebb"
+ },
+ {
+  "topic": "csillagok",
+  "prompt": "miért ragyognak a csillagok"
+ },
+ {
+  "topic": "kek_eg",
+  "prompt": "melyik színű fényt szórja jobban a levegő"
+ },
+ {
+  "topic": "kek_eg",
+  "prompt": "miért kék az ég"
+ },
+ {
+  "topic": "kek_eg",
+  "prompt": "miért nem zöld az ég"
+ },
+ {
+  "topic": "kek_eg",
+  "prompt": "mi adja az ég színét"
+ },
+ {
+  "topic": "kek_eg",
+  "prompt": "mi festi kékre az eget"
+ },
+ {
+  "topic": "kek_eg",
+  "prompt": "mitől kék az égbolt"
+ },
+ {
+  "topic": "szivarvany",
+  "prompt": "hogyan keletkezik a szivárvány"
+ },
+ {
+  "topic": "szivarvany",
+  "prompt": "mi az a szivárvány"
+ },
+ {
+  "topic": "szivarvany",
+  "prompt": "miért színes a szivárvány"
+ },
+ {
+  "topic": "szivarvany",
+  "prompt": "mikor lehet szivárványt látni"
+ },
+ {
+  "topic": "szivarvany",
+  "prompt": "mi az a színes ív az égen eső után"
+ },
+ {
+  "topic": "szivarvany",
+  "prompt": "mi bontja színekre a napfényt"
+ },
+ {
+  "topic": "eso",
+  "prompt": "miért potyog víz az égből"
+ },
+ {
+  "topic": "eso",
+  "prompt": "miből lesznek az esőcseppek"
+ },
+ {
+  "topic": "eso",
+  "prompt": "miért esik az eső"
+ },
+ {
+  "topic": "eso",
+  "prompt": "hogy kerül a víz a felhőből a földre"
+ },
+ {
+  "topic": "eso",
+  "prompt": "mitől kezd el esni egy felhőből"
+ },
+ {
+  "topic": "eso",
+  "prompt": "hogyan keletkezik az eső"
+ },
+ {
+  "topic": "ho",
+  "prompt": "hogyan keletkezik a hó"
+ },
+ {
+  "topic": "ho",
+  "prompt": "hol születnek a hópelyhek"
+ },
+ {
+  "topic": "ho",
+  "prompt": "miért havazik télen"
+ },
+ {
+  "topic": "ho",
+  "prompt": "miből van a hópehely"
+ },
+ {
+  "topic": "ho",
+  "prompt": "mi az a hó"
+ },
+ {
+  "topic": "ho",
+  "prompt": "mikor lesz eső helyett hó"
+ },
+ {
+  "topic": "villam",
+  "prompt": "mi az a mennydörgés"
+ },
+ {
+  "topic": "villam",
+  "prompt": "hogyan keletkezik a villámlás"
+ },
+ {
+  "topic": "villam",
+  "prompt": "van áram a villámban?"
+ },
+ {
+  "topic": "villam",
+  "prompt": "miért villámlik viharban"
+ },
+ {
+  "topic": "villam",
+  "prompt": "mi az a villám"
+ },
+ {
+  "topic": "villam",
+  "prompt": "miért dörög az ég"
+ },
+ {
+  "topic": "viz",
+  "prompt": "miből áll a víz"
+ },
+ {
+  "topic": "viz",
+  "prompt": "milyen atomok vannak a vízben"
+ },
+ {
+  "topic": "viz",
+  "prompt": "mi a víz vegyjele"
+ },
+ {
+  "topic": "viz",
+  "prompt": "mi az a h2o"
+ },
+ {
+  "topic": "viz",
+  "prompt": "mi a víz képlete"
+ },
+ {
+  "topic": "viz",
+  "prompt": "van oxigén a vízben?"
+ },
+ {
+  "topic": "novenyek",
+  "prompt": "miből él egy fa"
+ },
+ {
+  "topic": "novenyek",
+  "prompt": "miért kell fény a szobanövényemnek"
+ },
+ {
+  "topic": "novenyek",
+  "prompt": "mire használja a fű a napfényt"
+ },
+ {
+  "topic": "novenyek",
+  "prompt": "mi az a fotoszintézis"
+ },
+ {
+  "topic": "novenyek",
+  "prompt": "mit esznek a növények"
+ },
+ {
+  "topic": "novenyek",
+  "prompt": "hogyan táplálkoznak a növények"
+ },
+ {
+  "topic": "macska",
+  "prompt": "mennyit alszik egy macska"
+ },
+ {
+  "topic": "macska",
+  "prompt": "mit tudsz a macskákról"
+ },
+ {
+  "topic": "macska",
+  "prompt": "lát a macska a sötétben?"
+ },
+ {
+  "topic": "macska",
+  "prompt": "milyen a cicák szeme"
+ },
+ {
+  "topic": "macska",
+  "prompt": "miért alszik annyit a cicám"
+ },
+ {
+  "topic": "macska",
+  "prompt": "mesélj valamit a cicákról"
+ },
+ {
+  "topic": "kutya",
+  "prompt": "miért szimatol annyit a kutyám"
+ },
+ {
+  "topic": "kutya",
+  "prompt": "mióta él az ember mellett a kutya"
+ },
+ {
+  "topic": "kutya",
+  "prompt": "melyik állat az ember legjobb barátja"
+ },
+ {
+  "topic": "kutya",
+  "prompt": "mesélj a kutyákról"
+ },
+ {
+  "topic": "kutya",
+  "prompt": "jó a szaglása a kutyának?"
+ },
+ {
+  "topic": "kutya",
+  "prompt": "milyen állat a kutya"
+ },
+ {
+  "topic": "meh",
+  "prompt": "miből csinálják a méhek a mézet"
+ },
+ {
+  "topic": "meh",
+  "prompt": "ki porozza be a virágokat"
+ },
+ {
+  "topic": "meh",
+  "prompt": "miért hasznosak a méhek"
+ },
+ {
+  "topic": "meh",
+  "prompt": "mit csinálnak a méhek"
+ },
+ {
+  "topic": "meh",
+  "prompt": "miért szállnak a méhek virágról virágra"
+ },
+ {
+  "topic": "meh",
+  "prompt": "hogyan készül a méz"
+ },
+ {
+  "topic": "budapest",
+  "prompt": "mit tudsz budapestről"
+ },
+ {
+  "topic": "budapest",
+  "prompt": "milyen város budapest"
+ },
+ {
+  "topic": "budapest",
+  "prompt": "mi magyarország fővárosa"
+ },
+ {
+  "topic": "budapest",
+  "prompt": "mesélj a fővárosunkról"
+ },
+ {
+  "topic": "budapest",
+  "prompt": "melyik két városból lett budapest"
+ },
+ {
+  "topic": "budapest",
+  "prompt": "mi választja el budát pesttől"
+ },
+ {
+  "topic": "balaton",
+  "prompt": "melyik a legnagyobb tó magyarországon"
+ },
+ {
+  "topic": "balaton",
+  "prompt": "miért meleg nyáron a balaton"
+ },
+ {
+  "topic": "balaton",
+  "prompt": "mit tudsz a balatonról"
+ },
+ {
+  "topic": "balaton",
+  "prompt": "mély a balaton?"
+ },
+ {
+  "topic": "balaton",
+  "prompt": "gyorsan melegszik a balaton vize?"
+ },
+ {
+  "topic": "balaton",
+  "prompt": "mi az a balaton"
+ },
+ {
+  "topic": "duna",
+  "prompt": "milyen hosszú a duna"
+ },
+ {
+  "topic": "duna",
+  "prompt": "hová folyik a duna"
+ },
+ {
+  "topic": "duna",
+  "prompt": "melyik európa második leghosszabb folyója"
+ },
+ {
+  "topic": "duna",
+  "prompt": "mit kell tudni a dunáról"
+ },
+ {
+  "topic": "duna",
+  "prompt": "melyik folyó ömlik a fekete-tengerbe"
+ },
+ {
+  "topic": "duna",
+  "prompt": "a duna a leghosszabb folyó európában?"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "mennyibe kerül egy új telefon"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "ki nyerte a tegnapi meccset"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "mikor volt a mohácsi csata"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "melyik a legmagasabb hegy a világon"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "mennyi hétszer nyolc"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "meddig tart egy nátha"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "írj helyettem egy fogalmazást"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "mondd angolul, hogy alma"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "ki volt mátyás király"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "hány játékos van egy focicsapatban"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "mi franciaország fővárosa"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "mennyi most az euró árfolyama"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "hogyan készül a gulyásleves"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "hány kalória van egy banánban"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "hogyan kell palacsintát sütni"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "mit vegyek anyának karácsonyra"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "kapcsold fel a villanyt"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "mikor indul a vonat szegedre"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "ajánlj egy jó filmet"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "ki írta az egri csillagokat"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "hogyan kössek nyakkendőt"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "mennyi 125 meg 78"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "ki most a miniszterelnök"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "ki festette a mona lisát"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "fáj a fejem, mit vegyek be"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "rendelj nekem egy taxit"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "mi az élet értelme"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "hol vegyek olcsó cipőt"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "ébressz fel hétkor"
+ },
+ {
+  "topic": "nem_tudom",
+  "prompt": "hányan laknak kínában"
+ }
+]

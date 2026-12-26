@@ -5,6 +5,7 @@ import json
 import numpy as np
 import torch
 
+from keszit import csak_uj
 from modell import BETUK, D, EOS, H, KIMENET, MAPPA, SEP, UNK, V, WD, betolt, tokenek
 
 EKEZET_KEZDET = BETUK.index("á")
@@ -78,6 +79,10 @@ def main():
     (KIMENET / "eredmeny-int8.json").write_text(json.dumps(eredm, ensure_ascii=False, indent=1), encoding="utf-8")
     (MAPPA / "firmware" / "morzsa" / "weights.h").write_text(fejlec(t, pont["words"], chip), encoding="utf-8")
     print("int8 próbakérdések: %d/%d, tanítókérdések betűre pontosan: %d/%d, súlyok: %d bájt" % (jo, len(eredm), pontos, len(tan), sum(a.nbytes for a in t.values())))
+    helyes = {x["topic"]: x["assistant"] for x in tan}
+    vizsga = [dict(x, reply=chip.valasz(x["prompt"])[0]) for x in csak_uj(betolt("vizsga-kerdesek.json"), tan) if x["topic"] in helyes]
+    (KIMENET / "vizsga-int8.json").write_text(json.dumps(vizsga, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("int8 független vizsga: %d/%d" % (sum(x["reply"] == helyes[x["topic"]] for x in vizsga), len(vizsga)))
     for x in eredm:
         if x["expected_hint"] not in x["reply"]: print("  ", x["prompt"], "=>", x["reply"])
 

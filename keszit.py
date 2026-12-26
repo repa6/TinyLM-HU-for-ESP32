@@ -5,6 +5,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from temak_beszelgetes import BESZELGETES, NEM_TUDOM
+from temak_bovites import BOVITES
 from temak_tudas import MUSZAKI, MUSZAKI_SABLONOK, SABLONOK, TUDAS
 
 MAPPA = Path(__file__).resolve().parent
@@ -20,12 +21,12 @@ def szavak(s, hossz=None):
 def osszeallit():
     tanito, teszt = [], []
     for i, (az, valasz, kerdesek, probak, kulcs) in enumerate(BESZELGETES + [NEM_TUDOM]):
-        tanito += [dict(user=k, assistant=valasz, group=i, topic=az) for k in kerdesek]
+        tanito += [dict(user=k, assistant=valasz, group=i, topic=az) for k in kerdesek + BOVITES.get(az, [])]
         teszt += [dict(prompt=k, expected_hint=kulcs, topic=az) for k in probak]
     alap = len(BESZELGETES) + 1
     for i, (az, valasz, n, a, r, kerdesek, probak, kulcs) in enumerate(TUDAS, alap):
         sablon = (SABLONOK + (MUSZAKI_SABLONOK if az in MUSZAKI else [])) if a else []
-        osszes = list(dict.fromkeys([s.format(n=n, a=a, r=r) for s in sablon] + kerdesek))
+        osszes = list(dict.fromkeys([s.format(n=n, a=a, r=r) for s in sablon] + kerdesek + BOVITES.get(az, [])))
         tanito += [dict(user=k, assistant=valasz, group=i, topic=az) for k in osszes]
         teszt += [dict(prompt=k, expected_hint=kulcs, topic=az) for k in probak]
     return tanito, teszt
@@ -51,6 +52,12 @@ def ellenoriz(tanito, teszt):
     for az, _, n, a, *_ in TUDAS:
         if a and (n == "az") != (ekezet_nelkul(a)[0] in "aeiou"): hibak.append("hibás névelő: %s %s" % (n, a))
     return sorted(set(hibak))
+
+def csak_uj(kerdesek, tanito):
+    """Azok a kérdések, amelyeknek a szavai (sorrendtől és ragtól függetlenül) nem szerepeltek a tanításban."""
+    zsak = lambda s: frozenset(szavak(s, TO_HOSSZ))
+    ismert = {zsak(x["user"]) for x in tanito}
+    return [x for x in kerdesek if zsak(x["prompt"]) not in ismert]
 
 def bayes(tanito, teszt, hossz):
     """Egyszerű szózsák-osztályozó: megmutatja, a kérdésekből egyáltalán kitalálható-e a téma."""
