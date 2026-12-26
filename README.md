@@ -4,7 +4,7 @@ Magyarul válaszoló, parányi nyelvi modell, amely **teljes egészében egy ESP
 
 *A tiny Hungarian neural language model running entirely on an ESP8266, served as a chat page on your home Wi-Fi. Based on [TinyLM for ESP8266](https://github.com/srihariharanu/TinyLM-for-ESP8266) by Sri Hariharan U. Documentation is in Hungarian.*
 
-![Beszélgetés Morzsával](kepek/morzsa-beszelgetes.png)
+![Beszélgetés Morzsával](kepek/morzsa-beszelgetes-v0.2.0.png)
 
 ## Számokban
 
