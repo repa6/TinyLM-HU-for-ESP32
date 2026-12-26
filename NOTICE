@@ -1,11 +1,11 @@
-TinyLM-HU for ESP8266 (Morzsa)
+TinyLM-HU for ESP32 (Morzsa)
 Copyright 2026 sanchomuzax
 Apache License 2.0
 
 Ez a projekt a TinyLM for ESP8266 módosított változata:
 https://github.com/srihariharanu/TinyLM-for-ESP8266
 Módosítások (2026. december): magyar tanítóadat, ékezetes kimenet, 5 betűs szótövek, újraírt tanító- és exportálóprogram,
-otthoni Wi-Fi, új webes felület, a Black Board T5 LED-jeinek vezérlése.
+otthoni Wi-Fi, új webes felület, átírás ESP32-re.
 A TinyLM tanítóadatából semmit nem használ.
 
 Az eredeti projekt NOTICE fájlja változtatás nélkül:

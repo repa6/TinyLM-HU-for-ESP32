@@ -12,7 +12,7 @@ main{flex:1;overflow-y:auto;padding:8px 16px;display:flex;flex-direction:column;
 #p{display:flex;gap:8px;flex-wrap:wrap;padding:8px 16px}#p button{background:none;border:1px solid var(--k);color:var(--s);border-radius:18px;padding:8px 13px;font:inherit;font-size:14px}
 form{display:flex;gap:8px;padding:8px 16px 16px}input{flex:1;min-width:0;font:inherit;padding:11px 13px;border:1px solid var(--k);border-radius:12px;background:var(--l);color:var(--s)}
 form button{font:inherit;border:0;border-radius:12px;padding:0 18px;background:var(--z);color:#fff}button:disabled{opacity:.5}
-</style></head><body><header><h1>Morzsa</h1><p>Egy ESP8266 chip számolja a válaszokat, betűnként.</p></header><main id="m" aria-live="polite"></main>
+</style></head><body><header><h1>Morzsa</h1><p>Egy ESP32 chip számolja a válaszokat, betűnként.</p></header><main id="m" aria-live="polite"></main>
 <div id="p"><button>Ki vagy?</button><button>Mondj egy mesét!</button><button>Miért kék az ég?</button><button>Mi az a relé?</button></div>
 <form id="f"><input id="q" maxlength="120" placeholder="Írj Morzsának" aria-label="Kérdés" autocomplete="off"><button id="k">Küldés</button></form><script>
 const $=i=>document.getElementById(i),var_=ms=>new Promise(r=>setTimeout(r,ms));
