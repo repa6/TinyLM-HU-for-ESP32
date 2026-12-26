@@ -5,3 +5,5 @@
 #define MORZSA_CIM "http://192.168.1.50/"
 // A panel LED-jének lába, ha nem a GPIO 2 (nincs LED: -1).
 // #define MORZSA_LED 2
+// Jelszó a Wi-Fis frissítéshez (felhasználónév: morzsa). A főprogramba és a frissítőbe is bele kell fordítani.
+// #define MORZSA_FRISSITO_JELSZO "ide-a-sajat-jelszavad"

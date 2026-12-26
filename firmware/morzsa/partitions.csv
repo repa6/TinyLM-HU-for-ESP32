@@ -1,0 +1,7 @@
+# 4 MB flash. A főprogram a szokásos 0x10000 címen van, ezért a sima kábeles feltöltés is ide ír.
+# A frissítő a „factory” rész: a bootloader ezt indítja, ha az otadata üres vagy a főprogram hibás.
+# Name,   Type, SubType, Offset,   Size
+nvs,      data, nvs,     0x9000,   0x5000
+otadata,  data, ota,     0xe000,   0x2000
+morzsa,   app,  ota_0,   0x10000,  0x2D0000
+frissito, app,  factory, 0x2E0000, 0x120000
