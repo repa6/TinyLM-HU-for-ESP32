@@ -35,13 +35,14 @@ Kell hozzá egy ESP32 legalább 4 MB flash memóriával, az [arduino-cli](https:
 ```bash
 arduino-cli core install esp32:esp32@3.3.9 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
 bash fordit.sh
+bash fordit-frissito.sh
 esptool --port /dev/ttyUSB0 erase-flash
-esptool --port /dev/ttyUSB0 write-flash 0x0 kimenet/firmware/morzsa.ino.merged.bin
+esptool --port /dev/ttyUSB0 write-flash 0x0 kimenet/morzsa-teljes.bin
 ```
 
-A `morzsa.ino.merged.bin` a teljes 4 MB-os flash képe, ezért a 0x0 címre kell írni. A törlés a panel eredeti programját és a mentett Wi-Fi-adatokat is eltünteti. Ha meg akarod tartani, előbb mentsd le (`esptool read-flash 0 0x400000 mentes.bin`), és **a mentést ne oszd meg**: benne lehet a Wi-Fi-jelszavad.
+A `morzsa-teljes.bin` a főprogramot és a Wi-Fis frissítőt is tartalmazza. Ez a teljes 4 MB-os flash képe, ezért a 0x0 címre kell írni. A törlés a panel eredeti programját és a mentett Wi-Fi-adatokat is eltünteti. Ha meg akarod tartani, előbb mentsd le (`esptool read-flash 0 0x400000 mentes.bin`), és **a mentést ne oszd meg**: benne lehet a Wi-Fi-jelszavad.
 
-Ha a feltöltés nem indul el, tartsd nyomva a panel BOOT gombját, amíg az esptool csatlakozik. Más panelhez az `FQBN` változóval adhatsz meg másik beállítást, például ESP32-S3-hoz: `FQBN=esp32:esp32:esp32s3:PartitionScheme=huge_app bash fordit.sh`.
+Ha a feltöltés nem indul el, tartsd nyomva a panel BOOT gombját, amíg az esptool csatlakozik. Más panelhez az `FQBN` változóval adhatsz meg másik beállítást, például ESP32-S3-hoz: `FQBN=esp32:esp32:esp32s3:PartitionScheme=huge_app bash fordit.sh`. Ilyenkor a `kimenet/firmware/morzsa.ino.merged.bin` fájlt írd a panelre. A Wi-Fis frissítő egyelőre csak a klasszikus ESP32-höz készült.
 
 ### Első indítás
 
@@ -58,6 +59,25 @@ A felületen nincs jelszó, a hálózatodon bárki kérdezhet. Az internet felé
 ### LED
 
 Válasz közben villog a panel LED-je. Alapból a GPIO 2 lábat használja, ez a legtöbb ESP32 DevKit panelen jó. Másik lábhoz írd át a `MORZSA_LED` értékét a `helyi.h` fájlban, a `-1` kikapcsolja.
+
+## Frissítés Wi-Fin, két lépésben
+
+Az ESPEasy kétlépcsős frissítésének mintájára a panelen egy kis frissítőprogram is van a főprogram mellett. Így a főprogram (benne a modellel) 2,8 MB lehet, két teljes példányhoz csak 1,9 MB jutna.
+
+1. Fordítsd le az új programot: `bash fordit.sh`.
+2. Nyisd meg a http://morzsa.local/frissites oldalt, és indítsd el a frissítőt. A panel átindul, és ugyanazon a címen a feltöltő oldal jelenik meg.
+3. Válaszd ki a `kimenet/firmware/morzsa.ino.bin` fájlt. A feltöltés után magától visszaindul Morzsa.
+
+Ugyanez parancssorból: `bash frissit.sh` vagy `bash frissit.sh 192.168.1.50`.
+
+- **Először kábel kell:** a frissítő a fenti `morzsa-teljes.bin` fájllal kerül a panelre. Magát a frissítőt Wi-Fin nem lehet cserélni.
+- **Félbeszakadt feltöltés vagy sérült fájl után** a frissítő indul el, és újra próbálhatod.
+- **Ha az új program összeomlik** vagy nem jut túl az önellenőrzésen, a következő induláskor a frissítő jön vissza.
+- **A Wi-Fi-adatok megmaradnak.** Ha a frissítő nem éri el az otthoni Wi-Fit, `Morzsa-frissito` néven nyit sajátot (jelszó: `morzsa-esp32`), a feltöltő oldal ekkor a http://192.168.4.1/ címen van.
+- **Meggondoltad magad?** A „Vissza Morzsához” gomb feltöltés nélkül visszaindítja a főprogramot, 10 perc tétlenség után ez magától is megtörténik.
+- **Jelszó:** alapból a hálózatodon bárki tölthet fel programot. Ha ezt nem szeretnéd, állítsd be a `MORZSA_FRISSITO_JELSZO` értékét a `helyi.h` fájlban még az első kábeles feltöltés előtt. A felhasználónév `morzsa`.
+
+> **Mennyire kipróbált:** mindkét lépés, a félbeszakadt feltöltés, a sérült és az összeomló program is végigment az Espressif emulátorában (QEMU), emulált vezetékes hálózaton. A Wi-Fis részt valódi ESP32-n még ki kell próbálni. A kiosztás 4 MB-os klasszikus ESP32-höz készült.
 
 ## Saját témák tanítása
 
