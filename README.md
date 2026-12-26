@@ -16,8 +16,8 @@ Magyarul válaszoló, parányi nyelvi modell, amely **teljes egészében egy ESP
 | Próbakérdések, amelyek nem szerepeltek a tanításban | 99/106 jó (93%) |
 | Független vizsga, csak az új szóösszetételek | 236/297 jó (79%), a v0.1.0 modellje 168/297 (57%) |
 | Ugyanez egyszerű szóstatisztikával, neuronháló nélkül | 88%, illetve 71% |
-| Egy válasz ideje a hálózaton át | 3,7-4,9 másodperc (az első változaton mérve) |
-| Szabad memória működés közben | 41 KB (az első változaton mérve, a morzsa.local név kezelése nélkül) |
+| Egy válasz ideje a hálózaton át | 3,1-4,7 másodperc |
+| Szabad memória működés közben | 41 KB (fix IP-címmel) |
 | Tanítás Google Colabon, T4-es videokártyán | 104 másodperc |
 
 ## Mire ne számíts
@@ -47,7 +47,7 @@ A törlés a panel eredeti programját is eltünteti. Ha meg akarod tartani, el�
 
 Fix IP-címhez másold a `firmware/morzsa/helyi.pelda.h` fájlt `helyi.h` néven, és írd át.
 
-> **Kipróbálva:** AI-Thinker Black Board T5 (ESP-13), fix IP-címmel. A routertől kapott cím és a `morzsa.local` név lefordul, de valódi panelen még nem próbáltuk. A mostani, 246 ezer paraméteres modell is csak számítógépen futott eddig, a panelen az első, kisebb változat működött.
+> **Kipróbálva:** AI-Thinker Black Board T5 (ESP-13), fix IP-címmel, a v0.2.0 modelljével. A routertől kapott cím és a `morzsa.local` név lefordul, de valódi panelen még nem próbáltuk.
 
 A felületen nincs jelszó, a hálózatodon bárki kérdezhet. Az internet felé ne nyisd meg.
 
